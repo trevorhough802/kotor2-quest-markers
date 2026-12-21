@@ -1,0 +1,234 @@
+[
+ {
+  "name": "CClientExoApp-ish journal-list accessor (reads g_pAppManager)",
+  "addr": "0x580300",
+  "aob": "55 8B EC 83 EC 08 89 4D F8 A1 ?? ?? ?? ?? 8B 48 08 89 4D FC 8B 4D FC E8 ?? ?? ?? ?? 8B C8 E8 ?? ?? ?? ?? 8B E5 5D C3 CC",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x580300"
+ },
+ {
+  "name": "CServerExoApp::GetGlobalVarTable (+4 then +0x100fc)",
+  "addr": "0x51c890",
+  "aob": "55 8B EC 51 89 4D FC 8B 45 FC 8B 40 04 05 FC 00 01 00 8B E5 5D C3 CC CC CC CC CC CC CC CC CC CC 55 8B EC 51 89 4D FC",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x51c890"
+ },
+ {
+  "name": "CServerExoApp::GetPartyTable/journal host (+4 then +0x1f0b4)",
+  "addr": "0x51c8d0",
+  "aob": "55 8B EC 51 89 4D FC 8B 45 FC 8B 40 04 05 B4 F0 01 00 8B E5 5D C3 CC CC CC CC CC CC CC CC CC CC 55 8B EC 51 89 4D FC",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x51c8d0"
+ },
+ {
+  "name": "CSWGlobalVariableTable::GetBoolean",
+  "addr": "0x654740",
+  "aob": "89 4D DC 8B 45 08 50 8B 4D DC E8 ?? ?? ?? ?? 89 45 F0 8B 4D 0C C7 01 00 00 00 00",
+  "aob_offset_to_func": "0x25",
+  "count": 1,
+  "match": "0x654765"
+ },
+ {
+  "name": "CSWGlobalVariableTable::GetNumber",
+  "addr": "0x654860",
+  "aob": "89 4D DC 8B 45 08 50 8B 4D DC E8 ?? ?? ?? ?? 89 45 F0 8B 4D 0C C6 01 00 83 7D F0 00",
+  "aob_offset_to_func": "0x25",
+  "count": 1,
+  "match": "0x654885"
+ },
+ {
+  "name": "CSWGlobalVariableTable::FindIndex(name)",
+  "addr": "0x6545b0",
+  "aob": "55 8B EC 83 EC 0C 89 4D F4 8B 45 08 50 8B 4D F4 E8 ?? ?? ?? ?? 89 45 FC 8B 4D FC 6B C9 18 8B 55 F4 0F BE 04 0A 85 C0",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x6545b0"
+ },
+ {
+  "name": "CSWGlobalVariableTable::GetLocation",
+  "addr": "0x654970",
+  "aob": "E8 ?? ?? ?? ?? 83 C4 0C C7 45 FC FF FF FF FF 8D 4D E0 E8 ?? ?? ?? ?? EB 48 8B 4D F0",
+  "aob_offset_to_func": "0xb9",
+  "count": 1,
+  "match": "0x654a29"
+ },
+ {
+  "name": "journal list lazy getter (this+0x1b0)",
+  "addr": "0x5f7ae0",
+  "aob": "33 C5 50 8D 45 F4 64 A3 00 00 00 00 89 4D E8 8B 45 E8 83 B8 B0 01 00 00 00 75 47",
+  "aob_offset_to_func": "0x19",
+  "count": 1,
+  "match": "0x5f7af9"
+ },
+ {
+  "name": "CSWJournal list::GetEntryState(plotId)",
+  "addr": "0x6d0d40",
+  "aob": "83 C1 18 E8 ?? ?? ?? ?? 85 C0 74 11 8B 4D FC 6B C9 3C 8B 55 F0 8B 02 8B 44 08 20",
+  "aob_offset_to_func": "0x41",
+  "count": 1,
+  "match": "0x6d0d81"
+ },
+ {
+  "name": "VM ExecuteCommand GetJournalEntry",
+  "addr": "0x681350",
+  "aob": "E8 ?? ?? ?? ?? 85 C0 75 0A B8 2F F8 FF FF E9 ?? ?? ?? ?? 8B 0D ?? ?? ?? ?? 89 4D EC",
+  "aob_offset_to_func": "0x13",
+  "count": 1,
+  "match": "0x681363"
+ },
+ {
+  "name": "VM ExecuteCommand GetGlobalBoolean(0x242)/GetGlobalNumber(0x244)",
+  "addr": "0x67db70",
+  "aob": "64 A3 00 00 00 00 89 4D CC 8D 4D E8 E8 ?? ?? ?? ?? C7 45 FC 00 00 00 00 C6 45 F3 00",
+  "aob_offset_to_func": "0x1f",
+  "count": 1,
+  "match": "0x67db8f"
+ },
+ {
+  "name": "VM ExecuteCommand AddJournalQuestEntry",
+  "addr": "0x66c160",
+  "aob": "50 83 EC 5C A1 ?? ?? ?? ?? 33 C5 50 8D 45 F4 64 A3 00 00 00 00 89 4D 9C 8D 4D E4",
+  "aob_offset_to_func": "0x10",
+  "count": 1,
+  "match": "0x66c170"
+ },
+ {
+  "name": "CGuiInGame::ShowInGameMenu(idx)",
+  "addr": "0x7c9df0",
+  "aob": "50 83 EC 40 A1 ?? ?? ?? ?? 33 C5 50 8D 45 F4 64 A3 00 00 00 00 89 4D B4 8B 45 B4",
+  "aob_offset_to_func": "0x10",
+  "count": 1,
+  "match": "0x7c9e00"
+ },
+ {
+  "name": "CGuiInGame::HideInGameMenu",
+  "addr": "0x7ca060",
+  "aob": "55 8B EC 83 EC 2C 89 4D D4 8B 45 D4 83 B8 28 01 00 00 00 0F 84 ?? ?? ?? ?? 8B 0D ?? ?? ?? ?? 8B 51 04 89 55 F8 8B 4D F8",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x7ca060"
+ },
+ {
+  "name": "CGuiInGame::SwitchMenu(old,new) lazy panel creation",
+  "addr": "0x7d0760",
+  "aob": "50 83 EC 70 A1 ?? ?? ?? ?? 33 C5 50 8D 45 F4 64 A3 00 00 00 00 89 4D A8",
+  "aob_offset_to_func": "0x10",
+  "count": 1,
+  "match": "0x7d0770"
+ },
+ {
+  "name": "CClientExoAppInternal->GuiInGame trampoline (+0x40)",
+  "addr": "0x78c330",
+  "aob": "55 8B EC 51 89 4D FC 8B 45 FC 8B 48 40 E8 ?? ?? ?? ?? 8B E5 5D C3 CC CC CC CC CC CC CC CC CC CC 55 8B EC 6A FF",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x78c330"
+ },
+ {
+  "name": "CClientExoApp::GetGuiScene ([[this+4]+0x274])",
+  "addr": "0x73fea0",
+  "aob": "55 8B EC 83 EC 08 89 4D F8 8B 45 F8 8B 48 04 8B 91 74 02 00 00 89 55 FC 8B 45 FC 8B E5 5D C3 CC 55 8B EC 51 89 4D FC",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x73fea0"
+ },
+ {
+  "name": "CSWGuiMainInterface ctor",
+  "addr": "0x747210",
+  "aob": "68 ?? ?? ?? ?? 64 A1 00 00 00 00 50 81 EC 28 06 00 00 A1 ?? ?? ?? ?? 33 C5 89 45 E8",
+  "aob_offset_to_func": "0x5",
+  "count": 1,
+  "match": "0x747215"
+ },
+ {
+  "name": "CSWGuiMainInterface::UpdateMinimap",
+  "addr": "0x750790",
+  "aob": "55 8B EC 81 EC B4 00 00 00 89 8D 58 FF FF FF A1 ?? ?? ?? ?? 8B 48 04 89 4D B0 8B 4D B0 E8 ?? ?? ?? ?? 89 45 F8",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x750790"
+ },
+ {
+  "name": "CSWGuiMainInterface::SetMinimapTexture(lbl_map<resref>)",
+  "addr": "0x750c10",
+  "aob": "A1 ?? ?? ?? ?? 33 C5 50 8D 45 F4 64 A3 00 00 00 00 89 4D 84 C7 45 D8 00 00 00 00",
+  "aob_offset_to_func": "0x14",
+  "count": 1,
+  "match": "0x750c24"
+ },
+ {
+  "name": "CSWSArea::UpdateMapPartyPositions",
+  "addr": "0x53a8b0",
+  "aob": "55 8B EC 83 EC 20 89 4D E0 A1 ?? ?? ?? ?? 8B 48 04 89 4D E8 8B 4D E8 E8 ?? ?? ?? ??",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x53a8b0"
+ },
+ {
+  "name": "CSWAreaMap::WorldToMapPx",
+  "addr": "0x5f7060",
+  "aob": "55 8B EC 83 EC 14 89 4D EC D9 45 08 D9 5D FC D9 45 0C D9 5D F8 8B 45 EC 83 78 10 03",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x5f7060"
+ },
+ {
+  "name": "CSWAreaMap::SetData (ARE Map calibration)",
+  "addr": "0x5f6b90",
+  "aob": "55 8B EC 83 EC 24 89 4D F0 83 7D 08 00 75 05 E9 ?? ?? ?? ?? 83 7D 0C 58 7F 06",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x5f6b90"
+ },
+ {
+  "name": "CSWAreaMap::GetPartyPx(idx,&x,&y)",
+  "addr": "0x5f7350",
+  "aob": "55 8B EC 51 89 4D FC 8B 45 FC 33 C9 3B 48 04 1B D2 F7 DA 75 04 33 C0 EB 3E",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x5f7350"
+ },
+ {
+  "name": "CSWAreaMap::GetHeadingAngle(facing)",
+  "addr": "0x5f7170",
+  "aob": "55 8B EC 83 EC 0C 89 4D F8 8D 45 08 50 E8 ?? ?? ?? ?? 83 C4 04 D9 5D FC 8B 4D F8",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x5f7170"
+ },
+ {
+  "name": "CSWAreaMap::GetSize(&resX,&resY,&words)",
+  "addr": "0x5f7010",
+  "aob": "55 8B EC 51 89 4D FC 8B 45 FC 33 C9 3B 48 04 1B D2 F7 DA 75 04 33 C0 EB 26 8B 45 08",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x5f7010"
+ },
+ {
+  "name": "server area getter (cached at +0x1f328)",
+  "addr": "0x52f4c0",
+  "aob": "55 8B EC 83 EC 0C 89 4D F4 8B 45 F4 8B 4D F4 8B 90 24 F3 01 00 3B 91 60 00 01 00",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x52f4c0"
+ },
+ {
+  "name": "CServerExoApp::GetCurrentArea",
+  "addr": "0x51bd90",
+  "aob": "C2 04 00 CC CC CC CC CC CC CC CC CC CC CC CC CC CC CC 55 8B EC 51 89 4D FC 8B 45 14",
+  "aob_offset_to_func": "0x4e",
+  "count": 1,
+  "match": "0x51bdde"
+ },
+ {
+  "name": "GUI PushScissor (-> glScissor)",
+  "addr": "0x479460",
+  "aob": "55 8B EC 83 EC 70 83 3D ?? ?? ?? ?? 00 74 07 33 C0 E9 ?? ?? ?? ?? 8B 45 08 03 45 10",
+  "aob_offset_to_func": "0x0",
+  "count": 1,
+  "match": "0x479460"
+ }
+]

@@ -1,0 +1,421 @@
+[
+ {
+  "key": "0:ebo",
+  "name": "Ebon Hawk / prologue",
+  "modules": [
+   "001ebo",
+   "002ebo",
+   "003ebo",
+   "004ebo",
+   "005ebo",
+   "006ebo",
+   "007ebo"
+  ],
+  "areas": {
+   "001ebo": "Ebon Hawk - Interior",
+   "002ebo": "Ebon Hawk - Exterior Hull",
+   "003ebo": "Ebon Hawk - Interior",
+   "004ebo": "Ebon Hawk - Interior",
+   "005ebo": "Ebon Hawk - Interior",
+   "006ebo": "Untitled",
+   "007ebo": "Untitled"
+  },
+  "quests": [
+   "altroute",
+   "foutpost",
+   "galactichistory",
+   "landingrights",
+   "lightsaberquest",
+   "master_palace",
+   "rebuildhk47",
+   "recenthistory",
+   "recoverebonhawk",
+   "traces",
+   "tutorial_3cfd",
+   "tutorial_fix_ebo",
+   "tutorial_garage",
+   "tutorial_heal_pc"
+  ]
+ },
+ {
+  "key": "1:per",
+  "name": "Peragus",
+  "modules": [
+   "101per",
+   "102per",
+   "103per",
+   "104per",
+   "105per",
+   "106per",
+   "107per"
+  ],
+  "areas": {
+   "101per": "Peragus - Administration Level",
+   "102per": "Peragus - Mining Tunnels",
+   "103per": "Peragus - Fuel Depot",
+   "104per": "Peragus - Asteroid Exterior",
+   "105per": "Peragus - Dormitories",
+   "106per": "Peragus - Hangar Bay",
+   "107per": "Peragus - Hangar Bay Turret"
+  },
+  "quests": [
+   "galactichistory",
+   "medbaymur",
+   "pazaak_rules",
+   "pazaak_rules2",
+   "recenthistory",
+   "recoverebonhawk",
+   "rescuepc",
+   "rescuet3",
+   "turboliftlockdown",
+   "voiceprintprotocol"
+  ]
+ },
+ {
+  "key": "1:har",
+  "name": "Harbinger",
+  "modules": [
+   "151har",
+   "152har",
+   "153har",
+   "154har"
+  ],
+  "areas": {
+   "151har": "Harbinger - Command Deck",
+   "152har": "Harbinger - Crew Quarters",
+   "153har": "Harbinger - Engine Deck",
+   "154har": "Harbinger - Command Deck"
+  },
+  "quests": [
+   "orbitaldriftcharts",
+   "recenthistory"
+  ]
+ },
+ {
+  "key": "2:tel",
+  "name": "Telos",
+  "modules": [
+   "201tel",
+   "202tel",
+   "203tel",
+   "204tel",
+   "205tel",
+   "207tel",
+   "208tel",
+   "209tel",
+   "211tel",
+   "220tel",
+   "221tel",
+   "222tel",
+   "231tel",
+   "232tel",
+   "233tel",
+   "261tel",
+   "262tel"
+  ],
+  "areas": {
+   "201tel": "Citadel Station - Dock Module",
+   "202tel": "Citadel Station - Entertainment",
+   "203tel": "Citadel Station - Residential 082 East",
+   "204tel": "Citadel Station - Residential 082 West",
+   "205tel": "Untitled",
+   "207tel": "Citadel Station - Cantina",
+   "208tel": "Citadel Station - Bumani Exchange Corp.",
+   "209tel": "Czerka Offices",
+   "211tel": "Citadel Station - Swoop Race Track",
+   "220tel": "Citadel Station - Suburban",
+   "221tel": "Citadel Station - Suburban",
+   "222tel": "Citadel Station - Entertainment Module 081",
+   "231tel": "Telos - Restoration Zone",
+   "232tel": "Telos - Underground Base",
+   "233tel": "Telos - Czerka Site",
+   "261tel": "Telos - Polar Plateau",
+   "262tel": "Telos - Secret Academy"
+  },
+  "quests": [
+   "arrested",
+   "batono",
+   "baturem",
+   "blackmarket",
+   "caller",
+   "czerka_attack",
+   "czerkacall",
+   "czerkamain",
+   "ehind",
+   "ehstolen",
+   "exch_meeting",
+   "exchange",
+   "falt",
+   "fuel",
+   "fuel_sith",
+   "high_stakes",
+   "ithdip",
+   "killers",
+   "lightsaberquest",
+   "lostjedi",
+   "luxa",
+   "merc_attack",
+   "opo_chano",
+   "restdroid",
+   "smuggling",
+   "smuggling_tsf",
+   "yima"
+  ]
+ },
+ {
+  "key": "3:nar",
+  "name": "Nar Shaddaa",
+  "modules": [
+   "301nar",
+   "302nar",
+   "303nar",
+   "304nar",
+   "305nar",
+   "306nar",
+   "351nar",
+   "352nar",
+   "371nar"
+  ],
+  "areas": {
+   "301nar": "Nar Shaddaa - Refugee Landing Pad",
+   "302nar": "Nar Shaddaa - Refugee Quad",
+   "303nar": "Nar Shaddaa - Docks",
+   "304nar": "Nar Shaddaa - Jekk'Jekk Tarr",
+   "305nar": "Nar Shaddaa - Jekk'Jekk Tarr Tunnels",
+   "306nar": "Nar Shaddaa - Entertainment Promenade",
+   "351nar": "Nar Shaddaa - Goto's Yacht",
+   "352nar": "Untitled",
+   "371nar": "Nar Shaddaa Swoop Track"
+  },
+  "quests": [
+   "30001",
+   "30002",
+   "30003",
+   "30004",
+   "30005",
+   "30006",
+   "30007",
+   "30008",
+   "30010",
+   "30011",
+   "30012",
+   "bithstd",
+   "dancer",
+   "droid_warehouse",
+   "droidretrieval",
+   "droidwarehousepuzzle",
+   "ebonhawkidsignature",
+   "fuel",
+   "intergru",
+   "landingrights",
+   "lightsaberquest",
+   "lostjedi",
+   "lupoadv",
+   "newtraderoutes",
+   "papass",
+   "pdchamp",
+   "pddahn",
+   "pds4c8",
+   "pdsv",
+   "tradewar",
+   "voggahorde",
+   "voggathehutt"
+  ]
+ },
+ {
+  "key": "4:dxn",
+  "name": "Dxun",
+  "modules": [
+   "401dxn",
+   "402dxn",
+   "403dxn",
+   "404dxn",
+   "410dxn",
+   "411dxn",
+   "421dxn"
+  ],
+  "areas": {
+   "401dxn": "Dxun - Jungle Landing",
+   "402dxn": "Dxun - Jungle",
+   "403dxn": "Dxun - Mandalorian Ruins",
+   "404dxn": "Mandalorian Cache",
+   "410dxn": "Dxun - Jungle Tomb",
+   "411dxn": "Dxun - Sith Tomb",
+   "421dxn": "Dxun - Blockade Turret"
+  },
+  "quests": [
+   "altroute",
+   "battle_circle",
+   "explosivesit",
+   "foutpost",
+   "lightsaberquest",
+   "master_palace",
+   "missingm",
+   "pricepassage",
+   "scouthunt",
+   "tcannoks",
+   "tsupport",
+   "zchallenge"
+  ]
+ },
+ {
+  "key": "5:ond",
+  "name": "Onderon",
+  "modules": [
+   "501ond",
+   "502ond",
+   "503ond",
+   "504ond",
+   "505ond",
+   "506ond",
+   "510ond",
+   "511ond",
+   "512ond"
+  ],
+  "areas": {
+   "501ond": "Onderon - Iziz Spaceport",
+   "502ond": "Onderon - Merchant Quarter",
+   "503ond": "Onderon - Iziz Cantina",
+   "504ond": "Onderon - Sky Ramp",
+   "505ond": "Onderon Turret",
+   "506ond": "Onderon - Royal Palace",
+   "510ond": "Onderon Swoop Race Track",
+   "511ond": "Merchant Quarter",
+   "512ond": "Iziz - Western Square"
+  },
+  "quests": [
+   "cantinarats",
+   "deadline",
+   "docalibi",
+   "escape_merchant",
+   "lightsaberquest",
+   "lostjedi",
+   "master_palace",
+   "matter_leader",
+   "starportvisa"
+  ]
+ },
+ {
+  "key": "6:dan",
+  "name": "Dantooine",
+  "modules": [
+   "601dan",
+   "602dan",
+   "603dan",
+   "604dan",
+   "605dan",
+   "610dan",
+   "650dan"
+  ],
+  "areas": {
+   "601dan": "Dantooine - Khoonda Plains",
+   "602dan": "Dantooine - Khoonda",
+   "603dan": "Dantooine - Khoonda Plains",
+   "604dan": "Dantooine - Crystal Cave",
+   "605dan": "Dantooine - Enclave Courtyard",
+   "610dan": "Dantooine - Enclave Sublevel",
+   "650dan": "Dantooine - Rebuilt Jedi Enclave"
+  },
+  "quests": [
+   "akkere_hydro",
+   "cavecrawl",
+   "chguard",
+   "danthief",
+   "ghostrest",
+   "khoonda_doors",
+   "khoonda_droids",
+   "khoonda_guns",
+   "khoonda_medic",
+   "khoonda_morale",
+   "khoonda_traps",
+   "khoondad",
+   "lightsaberquest",
+   "lostjedi",
+   "lostshad",
+   "recenthistory",
+   "redemption",
+   "relicpast",
+   "ssensor"
+  ]
+ },
+ {
+  "key": "7:kor",
+  "name": "Korriban",
+  "modules": [
+   "701kor",
+   "702kor",
+   "710kor",
+   "711kor"
+  ],
+  "areas": {
+   "701kor": "Korriban - Valley of Dark Lords",
+   "702kor": "Korriban - Sith Academy",
+   "710kor": "Korriban - Shyrack Cave",
+   "711kor": "Korriban - Secret Tomb"
+  },
+  "quests": [
+   "hidden_power",
+   "jedi_tomb",
+   "lightsaberquest",
+   "lostjedi",
+   "traces",
+   "trapped"
+  ]
+ },
+ {
+  "key": "8:nih",
+  "name": "8:nih",
+  "modules": [
+   "851nih",
+   "852nih",
+   "853nih"
+  ],
+  "areas": {
+   "851nih": "Ravager - Command Deck",
+   "852nih": "Ravager - Bridge",
+   "853nih": "853NIH"
+  },
+  "quests": [
+   "defeatdarthnihilus",
+   "destroyravager"
+  ]
+ },
+ {
+  "key": "9:mal",
+  "name": "Malachor V",
+  "modules": [
+   "901mal",
+   "902mal",
+   "903mal",
+   "904mal",
+   "905mal",
+   "906mal",
+   "907mal"
+  ],
+  "areas": {
+   "901mal": "Malachor V - Surface",
+   "902mal": "Malachor V - Depths",
+   "903mal": "Malachor V - Trayus Academy",
+   "904mal": "Malachor V - Trayus Core",
+   "905mal": "Malachor V - Trayus Crescent",
+   "906mal": "Malachor V - Trayus Proving Grounds ",
+   "907mal": "Malachor V - Trayus Core"
+  },
+  "quests": [
+   "massshadowgenerator"
+  ]
+ },
+ {
+  "key": "9:cor",
+  "name": "9:cor",
+  "modules": [
+   "950cor"
+  ],
+  "areas": {
+   "950cor": "Ebon Hawk - Interior"
+  },
+  "quests": [
+   "lostjedi"
+  ]
+ }
+]

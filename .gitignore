@@ -1,0 +1,16 @@
+# tooling / local
+.venv/
+logs/
+analysis/
+*.log
+__pycache__/
+# built binaries (build from proxy/ with build.bat)
+*.dll
+*.obj
+*.exe
+# game-derived data (extracted from the user's own copy of KOTOR II; do not redistribute) - regenerate with tools/extract_quests.py
+data/quests.json
+data/quests_new.json
+data/inv/
+data/obj232.txt
+data/QUEST_REPORT_new.md

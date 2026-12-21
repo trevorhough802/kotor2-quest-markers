@@ -1,0 +1,812 @@
+[
+ {
+  "module": "602dan",
+  "quest": "khoonda_droids",
+  "kind": "placeable",
+  "tag": "comp_droid",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Use the Droid Control Station in the Khoonda droid bay to repair or reprogram the assault droids."
+ },
+ {
+  "module": "602dan",
+  "quest": "khoonda_guns",
+  "kind": "placeable",
+  "tag": "comp_turret",
+  "min_stage": 10,
+  "max_stage": 16,
+  "text": "Use the Turret Control Station inside Khoonda to fix, rig or retarget the outside gun turrets."
+ },
+ {
+  "module": "601dan",
+  "quest": "khoonda_traps",
+  "kind": "placeable",
+  "tag": "MineCheckW",
+  "min_stage": 10,
+  "max_stage": 30,
+  "text": "Use the west minefield spot outside Khoonda to plant or defuse mines."
+ },
+ {
+  "module": "601dan",
+  "quest": "khoonda_traps",
+  "kind": "placeable",
+  "tag": "MineCheckE",
+  "min_stage": 10,
+  "max_stage": 30,
+  "text": "Use the east minefield spot outside Khoonda to plant or defuse mines."
+ },
+ {
+  "module": "604dan",
+  "quest": "lostshad",
+  "kind": "placeable",
+  "tag": "vrookcage",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Reach the force cage deep in the kinrath cave to free Vrook or leave him to the mercenaries."
+ },
+ {
+  "module": "851nih",
+  "quest": "destroyravager",
+  "kind": "placeable",
+  "tag": "851com",
+  "min_stage": 55,
+  "max_stage": 56,
+  "text": "Use the Missile Bay Control console to unlock the missile bay, then take the fourth proton core."
+ },
+ {
+  "module": "403dxn",
+  "quest": "altroute",
+  "kind": "npc",
+  "tag": "g_mandalore",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Reach the Mandalorian ruins and speak with Mandalore about a shuttle to Onderon."
+ },
+ {
+  "module": "004ebo",
+  "quest": "landingrights",
+  "kind": "npc",
+  "tag": "RECapt",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Fight through the Red Eclipse slavers aboard the Hawk, then defeat or persuade their captain Cahhmakt to reclaim the ship."
+ },
+ {
+  "module": "402dxn",
+  "quest": "master_palace",
+  "kind": "npc",
+  "tag": "kelborn",
+  "min_stage": 60,
+  "max_stage": 65,
+  "text": "Return to Dxun and speak with Kelborn in the Mandalorian ruins about the urgent message waiting for you."
+ },
+ {
+  "module": "001ebo",
+  "quest": "tutorial_heal_pc",
+  "kind": "placeable",
+  "tag": "med_bin",
+  "min_stage": 10,
+  "max_stage": 14,
+  "text": "Search the medical storage bin in the Med Room for a medpac."
+ },
+ {
+  "module": "001ebo",
+  "quest": "tutorial_heal_pc",
+  "kind": "placeable",
+  "tag": "pc_invis",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Use the medpac on your wounded character lying in the Med Room."
+ },
+ {
+  "module": "001ebo",
+  "quest": "tutorial_fix_ebo",
+  "kind": "door",
+  "tag": "engine_door",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Plant a mine at the sealed engine room door and step back to blast it open."
+ },
+ {
+  "module": "106per",
+  "quest": "rescuepc",
+  "kind": "placeable",
+  "tag": "HangarTer",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Use the damaged hangar control terminal with T3 to repair it and check the emergency subsystems."
+ },
+ {
+  "module": "103per",
+  "quest": "rescuepc",
+  "kind": "placeable",
+  "tag": "ComputerPanel",
+  "min_stage": 10,
+  "max_stage": 20,
+  "text": "Use the Fuel Control Station in the fuel depot with T3 to open the emergency hatch to the administration level."
+ },
+ {
+  "module": "105per",
+  "quest": "turboliftlockdown",
+  "kind": "placeable",
+  "tag": "Mincon",
+  "min_stage": 10,
+  "max_stage": 15,
+  "text": "Use the mining log terminal and read its repeating flash-code sequence, which is the basis of the turbolift code."
+ },
+ {
+  "module": "105per",
+  "quest": "turboliftlockdown",
+  "kind": "placeable",
+  "tag": "TurboConsole",
+  "min_stage": 25,
+  "max_stage": 60,
+  "text": "Enter the decoded turbolift code into the turbolift console; if the code is reversed, key it in backwards."
+ },
+ {
+  "module": "103per",
+  "quest": "voiceprintprotocol",
+  "kind": "placeable",
+  "tag": "MilHighPlstcCylin",
+  "min_stage": 15,
+  "max_stage": 15,
+  "text": "Search the plasteel cylinder near the workbench area to take the Sonic Imprint Sensor."
+ },
+ {
+  "module": "103per",
+  "quest": "voiceprintprotocol",
+  "kind": "npc",
+  "tag": "HK50",
+  "min_stage": 20,
+  "max_stage": 98,
+  "text": "Talk to HK-50 with the sensor so it repeats the code in the maintenance officer's voice, letting you open the airlock."
+ },
+ {
+  "module": "151har",
+  "quest": "orbitaldriftcharts",
+  "kind": "placeable",
+  "tag": "NavcomI",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Use the bridge navicomputer to download the orbital drift charts (repair skill or a computer spike helps)."
+ },
+ {
+  "module": "151har",
+  "quest": "recenthistory",
+  "kind": "placeable",
+  "tag": "BrfRoomCon",
+  "min_stage": 10,
+  "max_stage": 60,
+  "text": "Log into the briefing room console to view crew holologs that reveal more about your past."
+ },
+ {
+  "module": "203tel",
+  "quest": "batono",
+  "kind": "door",
+  "tag": "d_apartmentc1",
+  "min_stage": 40,
+  "max_stage": 49,
+  "text": "Use the key from Chodo Habat to enter Batono's hideout in Residential 082 East and find him."
+ },
+ {
+  "module": "204tel",
+  "quest": "czerka_attack",
+  "kind": "door",
+  "tag": "d_ith_office",
+  "min_stage": 10,
+  "max_stage": 20,
+  "text": "Open Chodo's office door using Moza's passkey (or a charge) and fight the mercenaries inside."
+ },
+ {
+  "module": "202tel",
+  "quest": "blackmarket",
+  "kind": "npc",
+  "tag": "Samhan",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Show the blaster to Samhan Dobo at the Dobo Brothers' Emporium and ask about it."
+ },
+ {
+  "module": "209tel",
+  "quest": "czerkamain",
+  "kind": "npc",
+  "tag": "203_b4d4",
+  "min_stage": 30,
+  "max_stage": 39,
+  "text": "With Chano's credentials, talk to B-4D4 in the Czerka offices and convince him to return with you to the Ithorian compound."
+ },
+ {
+  "module": "209tel",
+  "quest": "czerkamain",
+  "kind": "placeable",
+  "tag": "203_mainframe",
+  "min_stage": 40,
+  "max_stage": 49,
+  "text": "As reprogrammed B-4D4, use the Czerka Mainframe console in the back room to copy the damning files for Chodo Habat."
+ },
+ {
+  "module": "203tel",
+  "quest": "exch_meeting",
+  "kind": "door",
+  "tag": "door_meeting",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Go alone through Apartment B3 in Residential 082 East to meet the Exchange contact."
+ },
+ {
+  "module": "203tel",
+  "quest": "exchange",
+  "kind": "door",
+  "tag": "Apartment",
+  "min_stage": 30,
+  "max_stage": 39,
+  "text": "Enter Apartment B2 (Opo Chano's door, east side) to collect the Exchange's debt."
+ },
+ {
+  "module": "203tel",
+  "quest": "exchange",
+  "kind": "door",
+  "tag": "Exchange",
+  "min_stage": 40,
+  "max_stage": 49,
+  "text": "Enter the Bumani Exchange Corp. offices in Residential 082 East to meet Loppak Slusk."
+ },
+ {
+  "module": "231tel",
+  "quest": "ehstolen",
+  "kind": "npc",
+  "tag": "BaoDur",
+  "min_stage": 30,
+  "max_stage": 35,
+  "text": "Find Bao-Dur in the RZ-0031 restoration zone to get his help finding the Ebon Hawk."
+ },
+ {
+  "module": "303nar",
+  "quest": "fuel",
+  "kind": "npc",
+  "tag": "Vogga",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Travel to Nar Shaddaa and ask Vogga the Hutt if he can supply fuel for Citadel Station."
+ },
+ {
+  "module": "209tel",
+  "quest": "killers",
+  "kind": "npc",
+  "tag": "203_Lorso",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Visit Jana Lorso's desk in the Czerka offices to find the two escaped criminals talking with her."
+ },
+ {
+  "module": "203tel",
+  "quest": "killers",
+  "kind": "npc",
+  "tag": "203_Gren",
+  "min_stage": 20,
+  "max_stage": 30,
+  "text": "Report back to Lt. Dol Grenn at the TSF office about what became of the escaped criminals."
+ },
+ {
+  "module": "203tel",
+  "quest": "opo_chano",
+  "kind": "npc",
+  "tag": "203_Chano",
+  "min_stage": 10,
+  "max_stage": 19,
+  "text": "Go to Apartment B2 and confront Opo Chano about his debt to the Exchange."
+ },
+ {
+  "module": "303nar",
+  "quest": "30010",
+  "kind": "placeable",
+  "tag": "ComputerPanel",
+  "min_stage": 1,
+  "max_stage": 1,
+  "text": "Use the pylon consoles to read each freighter's ID signature; divert power at the console near Fassa to reach the others."
+ },
+ {
+  "module": "303nar",
+  "quest": "30007",
+  "kind": "placeable",
+  "tag": "ComputerPanel",
+  "min_stage": 1,
+  "max_stage": 1,
+  "text": "Use the Pylon Power Console near Fassa to power one pylon at a time, or use Computer Use to power all pylons at once."
+ },
+ {
+  "module": "303nar",
+  "quest": "30008",
+  "kind": "npc",
+  "tag": "Fassa",
+  "min_stage": 1,
+  "max_stage": 1,
+  "text": "After visiting Goto's Yacht, talk to Fassa to get Odis a pilot job at the docks."
+ },
+ {
+  "module": "303nar",
+  "quest": "30011",
+  "kind": "door",
+  "tag": "TO_304NAR",
+  "min_stage": 1,
+  "max_stage": 1,
+  "text": "Enter the Jekk'Jekk Tarr through this door to find the Lunar Shadow's missing captain."
+ },
+ {
+  "module": "303nar",
+  "quest": "bithstd",
+  "kind": "door",
+  "tag": "pylon3",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Go through the Pylon 3 door to meet the Bith scientist's contact and hand over the payment."
+ },
+ {
+  "module": "303nar",
+  "quest": "droid_warehouse",
+  "kind": "npc",
+  "tag": "C7E3",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Report to the supervisor droid C7-E3 to receive T3-M4's work assignment."
+ },
+ {
+  "module": "303nar",
+  "quest": "droid_warehouse",
+  "kind": "npc",
+  "tag": "C6E3",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Speak with C6-E3, the assistant droid T3-M4 was assigned to, about getting through the inner doors."
+ },
+ {
+  "module": "303nar",
+  "quest": "droidwarehousepuzzle",
+  "kind": "door",
+  "tag": "Inner_Door",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Open the inner warehouse door: solve its character-rotation lock or get C6-E3 to unlock it."
+ },
+ {
+  "module": "301nar",
+  "quest": "ebonhawkidsignature",
+  "kind": "npc",
+  "tag": "Duros",
+  "min_stage": 20,
+  "max_stage": 26,
+  "text": "Talk to mechanic Tienn Tubb near the landing pad to have the Ebon Hawk's ID signature changed."
+ },
+ {
+  "module": "301nar",
+  "quest": "ebonhawkidsignature",
+  "kind": "npc",
+  "tag": "Kodin",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Get the droid TT-32 wants from Kodin, the droid parts merchant, then bring it back to TT-32."
+ },
+ {
+  "module": "301nar",
+  "quest": "ebonhawkidsignature",
+  "kind": "npc",
+  "tag": "tt32",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Return to TT-32 near Tienn's shop with the droid from Kodin to finish his request."
+ },
+ {
+  "module": "302nar",
+  "quest": "intergru",
+  "kind": "npc",
+  "tag": "Aaida",
+  "min_stage": 10,
+  "max_stage": 25,
+  "text": "Find Aaida in the refugee sector, and clear the Exchange guards so she can leave."
+ },
+ {
+  "module": "304nar",
+  "quest": "landingrights",
+  "kind": "npc",
+  "tag": "RedCaptain",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Confront the Red Eclipse captain aboard the Ebon Hawk: fight him or talk him into leaving."
+ },
+ {
+  "module": "301nar",
+  "quest": "lupoadv",
+  "kind": "placeable",
+  "tag": "c9t9i",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Use the terminal beside C9-T9's cage (with Borna's codes) to sabotage the droid via Computer Use or Repair."
+ },
+ {
+  "module": "306nar",
+  "quest": "papass",
+  "kind": "npc",
+  "tag": "DoorGuard",
+  "min_stage": 10,
+  "max_stage": 20,
+  "text": "Tell the Pazaak Den door guard the password once you have it, and he will let you in."
+ },
+ {
+  "module": "306nar",
+  "quest": "papass",
+  "kind": "npc",
+  "tag": "Kaalanah",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Pay Kallah-Nah for information, then pay again to learn the Pazaak Den password."
+ },
+ {
+  "module": "306nar",
+  "quest": "pds4c8",
+  "kind": "npc",
+  "tag": "drdplay",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Challenge the droid pazaak player S4-C8 inside the Pazaak Den, and beat her or reprogram her to quit."
+ },
+ {
+  "module": "306nar",
+  "quest": "pdsv",
+  "kind": "npc",
+  "tag": "Geredi",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Play Geredi at pazaak in the Pazaak Den, or use Twik'gar's message to make him leave."
+ },
+ {
+  "module": "301nar",
+  "quest": "tradewar",
+  "kind": "npc",
+  "tag": "Geeda",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Speak to Geeda, the rival Rodian merchant, to threaten her or hear her counteroffer."
+ },
+ {
+  "module": "301nar",
+  "quest": "tradewar",
+  "kind": "npc",
+  "tag": "Oondar",
+  "min_stage": 20,
+  "max_stage": 30,
+  "text": "Return to Oondar the Duros weapon merchant to settle the dispute over Geeda."
+ },
+ {
+  "module": "306nar",
+  "quest": "voggahorde",
+  "kind": "npc",
+  "tag": "Bartender",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Get juma juice from the cantina bartender (persuade him for a free bottle) to drug Vogga's kath hounds."
+ },
+ {
+  "module": "306nar",
+  "quest": "voggahorde",
+  "kind": "npc",
+  "tag": "TwilekDomo",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Female lead or Handmaiden: speak to dance trainer Domo and agree to dance for Vogga so he dozes off."
+ },
+ {
+  "module": "303nar",
+  "quest": "voggahorde",
+  "kind": "placeable",
+  "tag": "WaternUrn",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Pour the juma juice into the watering urn so the kath hounds fall asleep, then slip into the hoard."
+ },
+ {
+  "module": "402dxn",
+  "quest": "master_palace",
+  "kind": "npc",
+  "tag": "kelborn",
+  "min_stage": 60,
+  "max_stage": 60,
+  "text": "Return to the Mandalorian ruins on Dxun and talk to Kelborn about Master Kavar's urgent message."
+ },
+ {
+  "module": "402dxn",
+  "quest": "master_palace",
+  "kind": "npc",
+  "tag": "kelborn",
+  "min_stage": 65,
+  "max_stage": 65,
+  "text": "Return to the Mandalorian ruins on Dxun and talk to Kelborn about Colonel Tobin's urgent message."
+ },
+ {
+  "module": "403dxn",
+  "quest": "missingm",
+  "kind": "npc",
+  "tag": "xarga",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Kumus is free of the boma beasts; return to the Mandalorian camp and report your success to Xarga."
+ },
+ {
+  "module": "402dxn",
+  "quest": "missingm",
+  "kind": "placeable",
+  "tag": "p_detonator",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Dark side option: use the permacrete detonator beside Kumus' ledge to blow him up."
+ },
+ {
+  "module": "402dxn",
+  "quest": "scouthunt",
+  "kind": "npc",
+  "tag": "kelborn",
+  "min_stage": 40,
+  "max_stage": 40,
+  "text": "You have found enough scouts; go back and report your findings to Kelborn."
+ },
+ {
+  "module": "506ond",
+  "quest": "deadline",
+  "kind": "placeable",
+  "tag": "pl_termnorth",
+  "min_stage": 11,
+  "max_stage": 11,
+  "text": "Fight through the Sith in the north hall and disable the north security terminal."
+ },
+ {
+  "module": "506ond",
+  "quest": "deadline",
+  "kind": "placeable",
+  "tag": "pl_termeast",
+  "min_stage": 11,
+  "max_stage": 11,
+  "text": "Fight through the royal guards in the south hall and disable the south security terminal."
+ },
+ {
+  "module": "502ond",
+  "quest": "docalibi",
+  "kind": "npc",
+  "tag": "g_riiken",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Talk to Captain Riiken in the Merchant Square turret tower about Dhagon's arrest."
+ },
+ {
+  "module": "503ond",
+  "quest": "docalibi",
+  "kind": "npc",
+  "tag": "kiph",
+  "min_stage": 70,
+  "max_stage": 70,
+  "text": "Have Kiph in the cantina read the memory core from the droid head."
+ },
+ {
+  "module": "501ond",
+  "quest": "escape_merchant",
+  "kind": "placeable",
+  "tag": "shuttle_iziz",
+  "min_stage": 19,
+  "max_stage": 20,
+  "text": "Fight back through Iziz to the spaceport and board the Mandalorian shuttle to leave."
+ },
+ {
+  "module": "502ond",
+  "quest": "matter_leader",
+  "kind": "npc",
+  "tag": "gelesi",
+  "min_stage": 10,
+  "max_stage": 30,
+  "text": "Persuade or intimidate Captain Gelesi in the Iziz Cantina to leave Onderon with his family."
+ },
+ {
+  "module": "502ond",
+  "quest": "matter_leader",
+  "kind": "npc",
+  "tag": "bostuco",
+  "min_stage": 10,
+  "max_stage": 30,
+  "text": "Remove Captain Bostuco at the Sky Ramp by checking the camera on the console and overloading the terminal."
+ },
+ {
+  "module": "502ond",
+  "quest": "matter_leader",
+  "kind": "npc",
+  "tag": "g_riiken",
+  "min_stage": 10,
+  "max_stage": 30,
+  "text": "Get Captain Riiken dismissed by persuading him to voice doubts about local authority while a guard overhears, or kill him on patrol."
+ },
+ {
+  "module": "502ond",
+  "quest": "starportvisa",
+  "kind": "npc",
+  "tag": "terlyn",
+  "min_stage": 25,
+  "max_stage": 70,
+  "text": "Give a spare open visa to Terlyn so she and her children can leave Onderon."
+ },
+ {
+  "module": "502ond",
+  "quest": "starportvisa",
+  "kind": "npc",
+  "tag": "tolas",
+  "min_stage": 25,
+  "max_stage": 70,
+  "text": "Sell a spare open visa to Tolas the trader for credits (2,000, or 3,000 with Persuade)."
+ },
+ {
+  "module": "503ond",
+  "quest": "starportvisa",
+  "kind": "npc",
+  "tag": "npc_xaart",
+  "min_stage": 25,
+  "max_stage": 70,
+  "text": "Give a spare open visa to Xaart, the Republic agent, in the cantina."
+ },
+ {
+  "module": "503ond",
+  "quest": "starportvisa",
+  "kind": "npc",
+  "tag": "npc_sakarie",
+  "min_stage": 25,
+  "max_stage": 70,
+  "text": "Sell a spare open visa to the smuggler Sakarie in the cantina for 5,000 credits or the Qixoni Crystal."
+ },
+ {
+  "module": "601dan",
+  "quest": "akkere_hydro",
+  "kind": "npc",
+  "tag": "npc_akkere",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Find Akkere outside Khoonda and ask why his hydrospanner was inside the defense droid."
+ },
+ {
+  "module": "602dan",
+  "quest": "cavecrawl",
+  "kind": "npc",
+  "tag": "npc_zherron",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Return to Zherron in Khoonda and report the kinrath matriarch's death to collect your reward."
+ },
+ {
+  "module": "605dan",
+  "quest": "chguard",
+  "kind": "npc",
+  "tag": "npc_dopak",
+  "min_stage": 20,
+  "max_stage": 20,
+  "text": "Take Zherron's message to Dopak in the mercenary camp."
+ },
+ {
+  "module": "602dan",
+  "quest": "chguard",
+  "kind": "npc",
+  "tag": "npc_zherron",
+  "min_stage": 25,
+  "max_stage": 25,
+  "text": "Tell Zherron you delivered his message to Dopak."
+ },
+ {
+  "module": "610dan",
+  "quest": "danthief",
+  "kind": "npc",
+  "tag": "npc_jorran",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Find Jorran, the trapped salvager in the sublevel, and settle Suulru's modulator problem with him."
+ },
+ {
+  "module": "605dan",
+  "quest": "ghostrest",
+  "kind": "npc",
+  "tag": "npc_daraala",
+  "min_stage": 40,
+  "max_stage": 41,
+  "text": "Both bodies found: bring the will and the bodies back to Daraala at the salvager camp for a reward."
+ },
+ {
+  "module": "602dan",
+  "quest": "ghostrest",
+  "kind": "npc",
+  "tag": "npc_zherron",
+  "min_stage": 40,
+  "max_stage": 50,
+  "text": "Take the will and the bodies to Zherron in Khoonda to claim the salvagers' belongings."
+ },
+ {
+  "module": "602dan",
+  "quest": "khoonda_medic",
+  "kind": "npc",
+  "tag": "medic_droid",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Repair the med-bot in the Khoonda medical lab, or treat the wounded militia yourself, to get them back on their feet."
+ },
+ {
+  "module": "602dan",
+  "quest": "khoonda_medic",
+  "kind": "placeable",
+  "tag": "MilitiaWoundedA",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Treat the injured militia soldiers in the medical lab with Treat Injury; healed soldiers join the militia."
+ },
+ {
+  "module": "610dan",
+  "quest": "lostshad",
+  "kind": "placeable",
+  "tag": "deadmerc_cont",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Search the dead mercenaries in the Enclave sublevel to find Azkul's datapad showing Vrook was taken to the kinrath caves."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "footlocker_comp",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Search the footlocker holding a computer datapad; it lets you use the student terminals."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "computer_quiz",
+  "min_stage": 20,
+  "max_stage": 30,
+  "text": "Use the student computer panel to create an ID and start the Level One test."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "computer_library",
+  "min_stage": 30,
+  "max_stage": 30,
+  "text": "Check the Library computer panel for background on the Academy tests."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "computer_train",
+  "min_stage": 40,
+  "max_stage": 40,
+  "text": "Use the Training Room computer panel to take the test; Tuk'ata attack, then you are sent to the Detention Room."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "vash_container",
+  "min_stage": 50,
+  "max_stage": 50,
+  "text": "Search Lonna Vash's body in the Detention Room for her datapad and double-bladed lightsaber."
+ },
+ {
+  "module": "702kor",
+  "quest": "trapped",
+  "kind": "placeable",
+  "tag": "computer_torture",
+  "min_stage": 60,
+  "max_stage": 60,
+  "text": "Use the Detention Room console, choose Lonna Vash to unlock system commands and open the exit door."
+ },
+ {
+  "module": "702kor",
+  "quest": "traces",
+  "kind": "placeable",
+  "tag": "vash_container",
+  "min_stage": 10,
+  "max_stage": 10,
+  "text": "Find Lonna Vash's remains in the Detention Room of the Sith Academy."
+ }
+]
